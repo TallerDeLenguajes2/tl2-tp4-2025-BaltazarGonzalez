@@ -1,0 +1,18 @@
+[
+    {
+      "Id": 1,
+      "Nombre": "Juan Pérez",
+      "Direccion": "Av. Siempre Viva 742"
+    },
+    {
+      "Id": 2,
+      "Nombre": "María Gómez",
+      "Direccion": "Calle Falsa 123"
+    },
+    {
+      "Id": 3,
+      "Nombre": "Carlos López",
+      "Direccion": "Boulevard Central 56"
+    }
+  ]
+  

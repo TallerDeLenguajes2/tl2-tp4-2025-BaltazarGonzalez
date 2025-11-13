@@ -1,0 +1,52 @@
+[
+  {
+    "Numero": 132,
+    "nuevo": {
+      "nombre": "pablo",
+      "direccion": "san andres",
+      "telefono": 66
+    },
+    "estado": 0,
+    "cadete": null
+  },
+  {
+    "Numero": 30,
+    "nuevo": {
+      "nombre": "baltazar",
+      "direccion": "noruega",
+      "telefono": 15
+    },
+    "estado": 0,
+    "cadete": null
+  },
+  {
+    "Numero": 10,
+    "nuevo": {
+      "nombre": "sapo",
+      "direccion": "catamarca",
+      "telefono": 5
+    },
+    "estado": 0,
+    "cadete": null
+  },
+  {
+    "Numero": 14,
+    "nuevo": {
+      "nombre": "cr7",
+      "direccion": "portugal",
+      "telefono": 7
+    },
+    "estado": 0,
+    "cadete": null
+  },
+  {
+    "Numero": 1000,
+    "nuevo": {
+      "nombre": "pepito",
+      "direccion": "colombia",
+      "telefono": 500
+    },
+    "estado": 0,
+    "cadete": null
+  }
+]
